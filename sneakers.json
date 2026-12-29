@@ -15,6 +15,22 @@
 
   {
     "sneakerId": 3,
-    "brand":
+    "brand": "Vans",
+    "model": "High Tops",
+    "price": 44.00
+  },
+
+  {
+    "sneakerId": 4,
+    "brand": "Crocs",
+    "model": "Standard",
+    "price": 49.99
+  },
+
+  {
+    "sneakerId": 5,
+    "brand": "Crocs",
+    "model": "Lined",
+    "price": 59.99
   }
 ]
