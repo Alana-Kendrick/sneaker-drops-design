@@ -1,0 +1,19 @@
+The five operations:
+GET /sneakers -> 200
+GET /sneakers/4 -> 200
+POST /sneakers -> 201 (has body)
+PUT /sneakers/4 -> 200 (has body)
+DELETE /sneakers/4 -> 204
+
+Requests that would fail (under specific conditions):
+If ID doesn't exist:
+GET /sneakers/74 -> 404
+PUT /sneakers/74 ->  404
+DELETE /sneakers/74 -> 404
+
+If body is not valid:
+POST /sneakers -> 400
+PUT /sneakers -> 400
+
+If model value is blank:
+POST /sneakers -> 400
