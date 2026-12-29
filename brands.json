@@ -1,0 +1,37 @@
+[
+  {
+    "brandId": 1,
+    "name": "Crocs",
+    "headquarters": {
+      "city": "Atlanta",
+      "country": "USA"
+    }
+  },
+
+  {
+    "brandId": 2,
+    "name": "Reebok",
+    "headquarters": {
+      "city": "Bogota",
+      "country": "Colombia"
+    }
+  },
+
+  {
+    "brandId": 3,
+    "name": "Vans",
+    "headquarters": {
+      "city": "Lagos",
+      "country": "Nigeria"
+    }
+  },
+
+  {
+    "brandId": 4,
+    "name": "Nike",
+    "headquarters": {
+      "city": "Rome",
+      "country": "Italy"
+    }
+  }
+]

@@ -4,14 +4,14 @@
   "brand": "Reebok",
   "model": "18s",
   "price": 59.99
-},
+  },
 
-{
+  {
   "sneakerId": 2,
   "brand": "Nike",
   "model": "Air Forces",
   "price": 54.99
-},
+  },
 
   {
     "sneakerId": 3,
